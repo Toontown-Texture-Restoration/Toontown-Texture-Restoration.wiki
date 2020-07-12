@@ -18,4 +18,4 @@ The Toontown Spoofer, previously used for Toontown Online content packs, has a s
 ![](https://imgur.com/IGvpkRw)
 
 
-
+Courtesy to Benjamin8963 for writing out these instructions!
